@@ -1,0 +1,66 @@
+{
+  "classes": [
+    "Balletilla",
+    "Berenjena silvestre",
+    "Bugambilia",
+    "Estafiate",
+    "Guanabo",
+    "Guayabo",
+    "Pata de vaca",
+    "Ruda",
+    "Sangregado",
+    "Suelda con suelda"
+  ],
+  "info": {
+    "Balletilla": {
+      "nombre": "Balletilla (Alpinia zerumbet)",
+      "propiedades": "Propiedades medicinales:\n\n• Reduce la presión arterial alta\n• Efecto diurético\n• Alivia dolores de cabeza\n• Propiedades antiinflamatorias\n• Ayuda con problemas renales",
+      "preparacion": "Preparación:\n\nHervir 5 hojas de balletilla en 1 litro de agua durante 10 minutos. Colar y tomar 2-3 tazas al día. También se puede usar la raíz."
+    },
+    "Berenjena silvestre": {
+      "nombre": "Berenjena silvestre (Solanum torvum)",
+      "propiedades": "Propiedades medicinales:\n\n• Controla el colesterol\n• Regula el azúcar en sangre (antidiabética)\n• Propiedades antioxidantes\n• Antiinflamatoria\n• Ayuda con problemas hepáticos",
+      "preparacion": "Preparación:\n\nCortar el fruto en rodajas y hervir en agua durante 15 minutos. Tomar el líquido resultante en ayunas, una taza al día."
+    },
+    "Bugambilia": {
+      "nombre": "Bugambilia (Bougainvillea glabra)",
+      "propiedades": "Propiedades medicinales:\n\n• Alivia la tos y gripe\n• Reduce problemas respiratorios\n• Efecto antiinflamatorio\n• Propiedades antioxidantes\n• Ayuda con el asma",
+      "preparacion": "Preparación:\n\nHervir 5-6 flores de bugambilia en 1 litro de agua durante 10 minutos. Colar y tomar como té 2-3 veces al día con miel de abeja."
+    },
+    "Estafiate": {
+      "nombre": "Estafiate (Artemisia ludoviciana)",
+      "propiedades": "Propiedades medicinales:\n\n• Alivia dolores estomacales\n• Elimina parásitos intestinales\n• Reduce la fiebre\n• Propiedades antiespasmódicas\n• Regula la menstruación",
+      "preparacion": "Preparación:\n\nHervir un manojo pequeño de estafiate en 1 litro de agua por 10 minutos. Colar y tomar una taza antes de cada comida. No usar en embarazo."
+    },
+    "Guanabo": {
+      "nombre": "Guanábana (Annona muricata)",
+      "propiedades": "Propiedades medicinales:\n\n• Propiedades anticancerígenas (en estudio)\n• Antiparasitario natural\n• Regula la presión arterial\n• Efecto sedante y relajante\n• Antiinflamatorio",
+      "preparacion": "Preparación:\n\nHervir 10 hojas de guanábana en 1 litro de agua por 15 minutos. Tomar una taza en ayunas y otra antes de dormir. No exceder 3 tazas al día."
+    },
+    "Guayabo": {
+      "nombre": "Guayabo (Psidium guajava)",
+      "propiedades": "Propiedades medicinales:\n\n• Detiene la diarrea y disentería\n• Rico en vitamina C, fortalece el sistema inmune\n• Controla la glucosa en sangre\n• Cicatrizante bucal\n• Antiinflamatorio",
+      "preparacion": "Preparación:\n\nHervir 8-10 hojas de guayabo en 1 litro de agua por 10 minutos. Colar y tomar 2 tazas al día. Para diarrea, tomar en ayunas."
+    },
+    "Pata de vaca": {
+      "nombre": "Pata de Vaca (Bauhinia forficata)",
+      "propiedades": "Propiedades medicinales:\n\n• Controla el azúcar en sangre (hipoglucemiante)\n• Diurética, ayuda a los riñones\n• Reduce el colesterol\n• Propiedades antioxidantes\n• Antiinflamatoria",
+      "preparacion": "Preparación:\n\nHervir 4-5 hojas de pata de vaca en 1 litro de agua por 10 minutos. Colar y tomar una taza antes de cada comida principal. Ideal para diabéticos tipo 2."
+    },
+    "Ruda": {
+      "nombre": "Ruda (Ruta graveolens)",
+      "propiedades": "Propiedades medicinales:\n\n• Alivia dolores menstruales\n• Propiedades antiespasmódicas\n• Reduce la ansiedad y nerviosismo\n• Repelente natural de insectos\n• Antiinflamatoria",
+      "preparacion": "Preparación:\n\nAgregar 3-4 ramas pequeñas de ruda en agua caliente y reposar 5 minutos tapado. Tomar máximo 1 taza al día. ⚠️ No usar durante el embarazo. En dosis altas puede ser tóxica."
+    },
+    "Suelda con suelda": {
+      "nombre": "Suelda con Suelda (Commelina diffusa)",
+      "propiedades": "Propiedades medicinales:\n\n• Acelera la soldadura de huesos fracturados\n• Antiinflamatoria\n• Cicatrizante de heridas\n• Alivia dolores articulares\n• Uso en contusiones y golpes",
+      "preparacion": "Preparación:\n\nHervir un manojo de hojas y tallos en 1 litro de agua por 15 minutos. Tomar 2 tazas al día. También se puede aplicar la planta machacada directamente sobre la zona afectada como cataplasma."
+    },
+    "Sangregado": {
+      "nombre": "Sangre de Drago (Croton lechleri)",
+      "propiedades": "Propiedades medicinales:\n\n• Cicatrizante poderoso (interno y externo)\n• Alivia úlceras estomacales\n• Antidiarreico\n• Propiedades antimicrobianas\n• Antiinflamatorio",
+      "preparacion": "Preparación:\n\nPara uso interno: diluir 10 gotas de la resina en un vaso de agua tibia y tomar en ayunas. Para heridas externas: aplicar la resina directamente sobre la zona afectada."
+    }
+  }
+}

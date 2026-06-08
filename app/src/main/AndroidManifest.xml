@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- PERMISOS -->
+
+    <!-- Cámara para capturar fotos de plantas -->
+    <uses-permission android:name="android.permission.CAMERA"/>
+
+    <!-- Leer imágenes de galería (Android 13+) -->
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+
+    <!-- Leer almacenamiento externo (Android 12 e inferior) -->
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"
+        android:maxSdkVersion="32"/>
+
+    <!--
+        NOTA: android.permission.INTERNET ya NO es necesario.
+        La app funciona completamente sin conexión de red.
+        La inferencia se realiza localmente con ONNX Runtime.
+    -->
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false"/>
+
+    <application
+
+        android:allowBackup="true"
+        android:icon="@mipmap/ic_launcher"
+        android:label="HerbaScan"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.HerbaScan">
+
+        <!-- SPLASH -->
+
+        <activity
+            android:name=".SplashActivity"
+            android:exported="true">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN"/>
+                <category android:name="android.intent.category.LAUNCHER"/>
+            </intent-filter>
+
+        </activity>
+
+        <!-- MAIN -->
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="false"/>
+
+    </application>
+
+</manifest>

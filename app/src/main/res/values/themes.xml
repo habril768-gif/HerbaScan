@@ -1,0 +1,26 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style
+        name="Theme.HerbaScan"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="android:statusBarColor">#F7FBF4</item>
+        <item name="android:navigationBarColor">#F7FBF4</item>
+
+        <item name="colorPrimary">#3E946D</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#6C8F7B</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+
+        <item name="colorAccent">#3E946D</item>
+        <item name="android:colorAccent">#3E946D</item>
+
+        <item name="materialButtonStyle">@style/Widget.HerbaScan.Button</item>
+
+    </style>
+
+    <style name="Widget.HerbaScan.Button" parent="Widget.Material3.Button">
+        <item name="backgroundTint">@null</item>
+    </style>
+
+</resources>

@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F7FBF4">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="🍃 HerbaScan"
+
+
+            android:textColor="#315C3A"
+            android:textSize="30sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="22dp" />
+
+        <ImageView
+            android:id="@+id/imgPlanta"
+            android:layout_width="match_parent"
+            android:layout_height="290dp"
+            android:background="@drawable/imagen_redondeada"
+            android:contentDescription="Imagen planta"
+            android:scaleType="centerCrop"
+            android:layout_marginBottom="18dp" />
+
+        <LinearLayout
+            android:id="@+id/cardResultado"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/card_resultado"
+            android:orientation="horizontal"
+            android:padding="18dp"
+            android:layout_marginBottom="18dp">
+
+            <TextView
+                android:layout_width="44dp"
+                android:layout_height="wrap_content"
+                android:text=""
+                android:textSize="30sp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/txtNombre"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Planta no reconocida"
+                    android:textColor="#3F3F3F"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:id="@+id/txtPropiedades"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Intenta con otra foto más clara, con buena iluminación y enfocada solo en la planta."
+                    android:textColor="#777777"
+                    android:textSize="14sp"
+                    android:lineSpacingExtra="4dp"
+                    android:layout_marginTop="6dp" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnCamara"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Tomar foto"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:background="@drawable/boton_verde"
+            android:backgroundTint="@null"
+            android:layout_marginBottom="14dp" />
+
+        <Button
+            android:id="@+id/btnGaleria"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Seleccionar imagen"
+            android:textAllCaps="false"
+            android:textColor="#4B6B57"
+            android:textSize="17sp"
+            android:textStyle="bold"
+            android:background="@drawable/boton_blanco"
+            android:backgroundTint="@null"
+            android:layout_marginBottom="20dp" />
+
+        <ProgressBar
+            android:id="@+id/progressBar"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center_horizontal"
+            android:visibility="gone"
+            android:layout_marginBottom="12dp" />
+
+        <TextView
+            android:id="@+id/txtPreparacion"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text=""
+            android:textColor="#4E342E"
+            android:textSize="17sp"
+            android:lineSpacingExtra="6dp" />
+
+    </LinearLayout>
+</ScrollView>
